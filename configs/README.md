@@ -1,0 +1,1 @@
+Training hyperparameters and local input/output paths are defined in `src/flood_mapping/common.py`. The local MSMCFE encoder and model architecture is implemented in `src/flood_mapping/models.py`; no external configuration repository is required.
