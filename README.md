@@ -171,8 +171,6 @@ explicitly, and local-backbone outputs use a separate run directory.
   launching a long training run.
 - Keep training, validation, and test splits separate. Use validation for
   model selection and test only for final reporting.
-- This repository has passed Python syntax compilation, but has not been
-  validated end-to-end against a clean machine and the full source dataset.
 
 ## Citation
 
